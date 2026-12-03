@@ -10,6 +10,8 @@ in the JSON-LD `FAQPage`, and flags mismatches in both directions: a
 visible question with no match in the schema, and a schema question with
 no visible match on the page. It runs locally on an HTML file.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The default FAQ section markers are in Portuguese (plus "faq"), and the
 tool prints its report in Brazilian Portuguese. You can pass your own
 markers with `--marcador-faq`.

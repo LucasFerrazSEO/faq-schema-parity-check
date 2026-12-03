@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "faq-schema-parity-check"
+abstract: "FAQPage schema checker: compares the visible FAQ in a page's HTML with the FAQPage questions in its JSON-LD and flags mismatches in both directions. Python CLI, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/faq-schema-parity-check"
+url: "https://lucasferrazseo.com/glossario/schema-markup/"
+keywords:
+  - cli
+  - faq-schema
+  - faqpage
+  - json-ld
+  - python
+  - schema-markup
+  - schema-org
+  - seo
+  - structured-data
+  - validator

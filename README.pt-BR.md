@@ -10,6 +10,8 @@ compara as perguntas de FAQ visíveis no HTML de uma página contra os nós
 dois sentidos: pergunta visível sem par no schema, pergunta no schema sem
 par visível na página. Roda localmente, sobre um arquivo HTML.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

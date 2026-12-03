@@ -11,6 +11,8 @@ diferencias en ambas direcciones: una pregunta visible sin correspondencia
 en el schema y una pregunta del schema sin correspondencia visible en la
 página. Se ejecuta localmente sobre un archivo HTML.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Los marcadores predeterminados de la sección FAQ están en portugués (además
 de "faq"), y la herramienta imprime su informe en portugués de Brasil.
 Puedes pasar tus propios marcadores con `--marcador-faq`.
