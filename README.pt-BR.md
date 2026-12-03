@@ -12,8 +12,28 @@ par visível na página. Roda localmente, sobre um arquivo HTML.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Verificador de paridade entre o FAQ e o schema FAQPage em linha de comando |
+| Para quem é | Editores que mantêm um FAQ visível e um JSON-LD FAQPage na mesma página |
+| Problema que resolve | Schema FAQPage desatualizado depois de uma edição de conteúdo deixa de bater com as perguntas que o visitante vê |
+| O que verifica | Perguntas visíveis do FAQ (H2 a H4 terminados em ?), nós Question do FAQPage (mainEntity ou hasPart), divergências nos dois sentidos |
+| Entrada | Arquivo HTML publicado com o FAQ visível e o JSON-LD |
+| Saída | Relatório no terminal, código de saída 0 com paridade total, 1 com qualquer divergência, 2 quando nada pode ser lido |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Localmente, sobre um arquivo HTML |
+| Idioma do relatório | Português do Brasil (marcadores padrão da seção de FAQ em português, ajustáveis com `--marcador-faq`) |
+| Superfícies relacionadas | Resultados avançados do Google |
+| Limitações | Depende de um heading reconhecível na seção de FAQ e não valida o conteúdo das respostas |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

@@ -17,8 +17,28 @@ Los marcadores predeterminados de la sección FAQ están en portugués (además
 de "faq"), y la herramienta imprime su informe en portugués de Brasil.
 Puedes pasar tus propios marcadores con `--marcador-faq`.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Verificador de paridad entre el FAQ y el schema FAQPage en línea de comandos |
+| Para quién es | Editores que mantienen un FAQ visible y un JSON-LD FAQPage en la misma página |
+| Problema que resuelve | Un schema FAQPage desactualizado tras una edición del contenido deja de coincidir con las preguntas que ve el visitante |
+| Qué verifica | Preguntas visibles del FAQ (H2 a H4 terminados en ?), nodos Question del FAQPage (mainEntity o hasPart), discrepancias en ambos sentidos |
+| Entrada | Archivo HTML publicado con el FAQ visible y el JSON-LD |
+| Salida | Informe en la terminal, código de salida 0 con paridad total, 1 ante cualquier discrepancia, 2 cuando no se puede leer nada |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sobre un archivo HTML |
+| Idioma del informe | Portugués de Brasil (marcadores predeterminados de la sección de FAQ en portugués, ajustables con `--marcador-faq`) |
+| Superficies relacionadas | Resultados enriquecidos de Google |
+| Limitaciones | Depende de un encabezado reconocible en la sección de FAQ y no valida el contenido de las respuestas |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)

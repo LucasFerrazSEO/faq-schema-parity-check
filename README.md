@@ -16,8 +16,28 @@ The default FAQ section markers are in Portuguese (plus "faq"), and the
 tool prints its report in Brazilian Portuguese. You can pass your own
 markers with `--marcador-faq`.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line FAQ and FAQPage schema parity checker |
+| Who it is for | Editors who keep a visible FAQ and a FAQPage JSON-LD on the same page |
+| Problem it solves | A FAQPage schema left outdated after a content edit no longer matches the questions visitors see |
+| What it checks | Visible FAQ questions (H2 to H4 ending in ?), Question nodes of the FAQPage (mainEntity or hasPart), mismatches in both directions |
+| Input | Published HTML file with the visible FAQ and the JSON-LD |
+| Output | Terminal report, exit code 0 with full parity, 1 on any mismatch, 2 when nothing can be read |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, on an HTML file |
+| Report language | Brazilian Portuguese (default FAQ markers in Portuguese, adjustable with `--marcador-faq`) |
+| Related surfaces | Google rich results |
+| Limitations | It depends on a recognizable FAQ section heading and does not validate the answer content |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
