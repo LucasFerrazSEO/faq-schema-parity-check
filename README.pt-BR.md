@@ -10,7 +10,7 @@ compara as perguntas de FAQ visíveis no HTML de uma página contra os nós
 dois sentidos: pergunta visível sem par no schema, pergunta no schema sem
 par visível na página. Roda localmente, sobre um arquivo HTML.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -28,7 +28,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Resultados avançados do Google |
 | Limitações | Depende de um heading reconhecível na seção de FAQ e não valida o conteúdo das respostas |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -145,10 +145,8 @@ FAQ editado sem atualizar o schema já foi bug recorrente.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (verbete do glossário da Lucas Ferraz SEO): o que é schema markup, os tipos, como testar e o que mudou com o fim do resultado rico de FAQ.
-- [O que colocar no FAQ do site para o cliente chegar ao WhatsApp já decidido](https://lucasferrazseo.com/blog/sites-para-empresas/faq-do-site/) (artigo do blog da Lucas Ferraz SEO): quais perguntas colocar no FAQ de uma empresa de serviço: preço, prazo e região.
 - [O que se sabe sobre schema markup e IA em 2026](https://lucasferraz.com/blog/schema-markup-e-citacao-por-ia/) (artigo no lucasferraz.com): o que o Google, a Microsoft e as medições publicadas dizem sobre dados estruturados e respostas de IA.
 
 ## Repositórios relacionados

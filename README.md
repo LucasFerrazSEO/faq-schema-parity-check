@@ -10,7 +10,7 @@ in the JSON-LD `FAQPage`, and flags mismatches in both directions: a
 visible question with no match in the schema, and a schema question with
 no visible match on the page. It runs locally on an HTML file.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The default FAQ section markers are in Portuguese (plus "faq"), and the
 tool prints its report in Brazilian Portuguese. You can pass your own
@@ -32,7 +32,7 @@ markers with `--marcador-faq`.
 | Related surfaces | Google rich results |
 | Limitations | It depends on a recognizable FAQ section heading and does not validate the answer content |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -150,10 +150,8 @@ bug.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (glossary entry, Lucas Ferraz SEO): what schema markup is, its types, how to test it and what changed with the end of the FAQ rich result.
-- [O que colocar no FAQ do site para o cliente chegar ao WhatsApp já decidido](https://lucasferrazseo.com/blog/sites-para-empresas/faq-do-site/) (article on the Lucas Ferraz SEO blog): what questions to put in a service business FAQ: price, timeline and service area.
 - [O que se sabe sobre schema markup e IA em 2026](https://lucasferraz.com/blog/schema-markup-e-citacao-por-ia/) (article on lucasferraz.com): what Google, Microsoft and published measurements say about structured data and AI answers.
 
 ## Related repositories

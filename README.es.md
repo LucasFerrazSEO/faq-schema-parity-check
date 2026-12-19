@@ -11,7 +11,7 @@ diferencias en ambas direcciones: una pregunta visible sin correspondencia
 en el schema y una pregunta del schema sin correspondencia visible en la
 página. Se ejecuta localmente sobre un archivo HTML.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 Los marcadores predeterminados de la sección FAQ están en portugués (además
 de "faq"), y la herramienta imprime su informe en portugués de Brasil.
@@ -33,7 +33,7 @@ Puedes pasar tus propios marcadores con `--marcador-faq`.
 | Superficies relacionadas | Resultados enriquecidos de Google |
 | Limitaciones | Depende de un encabezado reconocible en la sección de FAQ y no valida el contenido de las respuestas |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -150,10 +150,8 @@ un FAQ editado sin actualizar el schema solía ser un error recurrente.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (entrada del glosario de Lucas Ferraz SEO): qué es el schema markup, sus tipos, cómo probarlo y qué cambió con el fin del resultado enriquecido de FAQ.
-- [O que colocar no FAQ do site para o cliente chegar ao WhatsApp já decidido](https://lucasferrazseo.com/blog/sites-para-empresas/faq-do-site/) (artículo del blog de Lucas Ferraz SEO): qué preguntas incluir en el FAQ de una empresa de servicios: precio, plazo y región.
 - [O que se sabe sobre schema markup e IA em 2026](https://lucasferraz.com/blog/schema-markup-e-citacao-por-ia/) (artículo en lucasferraz.com): lo que Google, Microsoft y las mediciones publicadas dicen sobre los datos estructurados y las respuestas de IA.
 
 ## Repositorios relacionados
