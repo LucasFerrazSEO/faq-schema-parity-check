@@ -29,7 +29,7 @@ markers with `--marcador-faq`.
 | Requirements | Python 3.9+, standard library only |
 | Runs on | Locally, on an HTML file |
 | Report language | Brazilian Portuguese (default FAQ markers in Portuguese, adjustable with `--marcador-faq`) |
-| Related surfaces | Google rich results |
+| Related surfaces | Google Search and other systems that read structured data (Google no longer shows FAQ rich results) |
 | Limitations | It depends on a recognizable FAQ section heading and does not validate the answer content |
 | License | MIT |
 | Author | Lucas Ferraz |
@@ -54,10 +54,12 @@ markers with `--marcador-faq`.
 
 ## Background
 
-This mismatch can keep a `FAQPage` from producing a rich result in Google
-(Google checks whether the marked-up text matches what the visitor sees).
-It can also lead an AI to cite, as an answer, a question that no longer
-exists in the visible text. A schema left outdated after a content edit
+Google stopped showing FAQ rich results on May 7, 2026
+([Google Search updates](https://developers.google.com/search/updates)),
+so this check will not earn one. It is about consistency: structured data
+should describe what the visitor sees, and a mismatch can lead a system
+that reads the markup to use a question that no longer exists in the
+visible text. A schema left outdated after a content edit
 is a silent bug that only shows up when someone audits both layers
 together.
 

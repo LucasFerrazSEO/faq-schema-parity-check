@@ -25,7 +25,7 @@ Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optim
 | Requisitos | Python 3.9+, só biblioteca padrão |
 | Onde roda | Localmente, sobre um arquivo HTML |
 | Idioma do relatório | Português do Brasil (marcadores padrão da seção de FAQ em português, ajustáveis com `--marcador-faq`) |
-| Superfícies relacionadas | Resultados avançados do Google |
+| Superfícies relacionadas | Busca do Google e outros sistemas que leem dados estruturados (o Google não mostra mais o resultado enriquecido de FAQ) |
 | Limitações | Depende de um heading reconhecível na seção de FAQ e não valida o conteúdo das respostas |
 | Licença | MIT |
 | Autor | Lucas Ferraz |
@@ -50,10 +50,12 @@ Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optim
 
 ## Contexto
 
-Essa divergência pode impedir um `FAQPage` de gerar rich result no Google
-(o Google confere se o texto marcado bate com o que a pessoa vê). Também
-pode levar uma IA a citar como resposta uma pergunta que já não existe
-mais no texto visível. Schema desatualizado depois de uma edição de
+O Google deixou de mostrar o resultado enriquecido de FAQ em 7 de maio de
+2026 ([atualizações da Busca](https://developers.google.com/search/updates)),
+então esta checagem não serve para conquistar um. Ela trata de coerência:
+o dado estruturado deve descrever o que a pessoa vê, e a divergência pode
+levar um sistema que lê a marcação a usar uma pergunta que já não existe
+no texto visível. Schema desatualizado depois de uma edição de
 conteúdo é um bug silencioso, que só aparece quando alguém audita as duas
 camadas juntas.
 

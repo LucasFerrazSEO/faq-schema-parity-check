@@ -16,9 +16,9 @@ O QUE FAZ
 
     Depois compara as duas listas (por texto normalizado) e reporta:
     pergunta visível sem par no schema, pergunta no schema sem par visível
-    na página. Essa divergência é o motivo mais comum de um FAQPage não
-    gerar rich result no Google, ou de uma IA citar uma pergunta que já não
-    existe mais no texto.
+    na página. O Google deixou de mostrar o resultado enriquecido de FAQ em
+    2026-05-07; a checagem trata de coerência, para que um sistema que lê a
+    marcação não use uma pergunta que já não existe no texto.
 
 USO
     python faq_schema_parity_check.py pagina.html

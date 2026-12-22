@@ -30,7 +30,7 @@ Puedes pasar tus propios marcadores con `--marcador-faq`.
 | Requisitos | Python 3.9+, solo biblioteca estándar |
 | Dónde se ejecuta | Localmente, sobre un archivo HTML |
 | Idioma del informe | Portugués de Brasil (marcadores predeterminados de la sección de FAQ en portugués, ajustables con `--marcador-faq`) |
-| Superficies relacionadas | Resultados enriquecidos de Google |
+| Superficies relacionadas | Búsqueda de Google y otros sistemas que leen datos estructurados (Google ya no muestra resultados enriquecidos de FAQ) |
 | Limitaciones | Depende de un encabezado reconocible en la sección de FAQ y no valida el contenido de las respuestas |
 | Licencia | MIT |
 | Autor | Lucas Ferraz |
@@ -55,10 +55,12 @@ Puedes pasar tus propios marcadores con `--marcador-faq`.
 
 ## Antecedentes
 
-Esta diferencia puede impedir que un `FAQPage` genere un resultado
-enriquecido en Google (Google comprueba si el texto marcado coincide con lo
-que ve el visitante). También puede llevar a una IA a citar, como
-respuesta, una pregunta que ya no existe en el texto visible. Un schema que
+Google dejó de mostrar el resultado enriquecido de FAQ el 7 de mayo de 2026
+([actualizaciones de la Búsqueda](https://developers.google.com/search/updates)),
+así que esta verificación no sirve para conseguir uno. Trata de coherencia:
+los datos estructurados deben describir lo que ve el visitante, y la
+diferencia puede llevar a un sistema que lee el marcado a usar una pregunta
+que ya no existe en el texto visible. Un schema que
 queda desactualizado tras una edición del contenido es un error silencioso
 que solo aparece cuando alguien audita las dos capas juntas.
 
